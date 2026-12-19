@@ -1,6 +1,6 @@
 # Jelajah IPA Kelas 8
 
-Situs belajar IPA Kelas 8: **Wahana** (praktik 3D), **Misi** (materi + tantangan), **Latihan** (soal + pembahasan di wahana), dan **Uji** (soal bertahap: diketahui, ditanya, jawaban; khusus bab Energi) untuk bab **Energi** dan **Gelombang**. Situs ini statis (satu `index.html`), jadi tidak butuh build.
+Situs belajar IPA Kelas 8: **Wahana** (praktik 3D), **Misi** (materi + tantangan), **Latihan** (bab Energi: soal + pembahasan di wahana; bab Gelombang: 11 soal + pembahasan, soal hitungan bertahap: diketahui, ditanya, jawaban), dan **Uji** (soal bertahap; khusus bab Energi) untuk bab **Energi** dan **Gelombang**. Situs ini statis (satu `index.html`), jadi tidak butuh build.
 
 Nama proyek di semua tempat dibuat sama supaya mudah dicari di Cloudflare: **`jelajah-ipa-kelas8`**.
 
@@ -12,6 +12,10 @@ Nama proyek di semua tempat dibuat sama supaya mudah dicari di Cloudflare: **`je
 | `public/uji.js` | Tampilan dan logika menu Uji |
 | `public/uji-data.js` | Soal, kunci, dan pembahasan menu Uji (dari file Word) |
 | `public/uji/` | Gambar pendukung soal menu Uji |
+| `public/misi-gelombang.js` | Materi menu Misi bab Gelombang (kartu materi, ilustrasi, dan gayanya) |
+| `public/latihan-gel.js` | Tampilan dan logika menu Latihan bab Gelombang |
+| `public/latihan-gel-data.js` | 11 soal, kunci, dan pembahasan menu Latihan bab Gelombang (dari file Word) |
+| `public/latihan-gel/` | Gambar soal dan pembahasan menu Latihan bab Gelombang |
 | `public/_headers` | Header keamanan dan cache |
 | `wrangler.jsonc` | Konfigurasi Cloudflare Workers (aset statis) |
 | `package.json` | Perintah `dev`, `deploy`, `deploy:pages` |
