@@ -14,3 +14,12 @@
 
 /uji-data.js
   Cache-Control: no-cache
+
+/misi-gelombang.js
+  Cache-Control: no-cache
+
+/latihan-gel-data.js
+  Cache-Control: no-cache
+
+/latihan-gel.js
+  Cache-Control: no-cache
